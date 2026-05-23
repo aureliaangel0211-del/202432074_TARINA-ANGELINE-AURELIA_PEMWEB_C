@@ -1,0 +1,107 @@
+/* Tarina Angeline Aurelia_202432074 */
+
+body{
+    margin:0;
+    background:#efefef;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width:74%;
+    margin:50px auto;
+    background:#f5f5f5;
+    min-height:700px;
+    border:1px solid #d8d8d8;
+}
+
+header{
+    background:#4f73b7;
+    text-align:center;
+    padding:40px 20px 20px;
+}
+
+header h1{
+    margin:0;
+    color:white;
+    font-size:32px;
+    font-weight:bold;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+    font-size:12px;
+}
+
+nav a.active{
+    font-weight:bold;
+    text-decoration:underline;
+}
+
+main{
+    display:flex;
+    justify-content:center;
+    padding-top:35px;
+}
+
+.reg-form{
+    width:52%;
+}
+
+fieldset{
+    background:white;
+    border:1px solid #d9d9d9;
+    border-top:4px solid #4f73b7;
+    border-radius:8px;
+    padding:30px;
+}
+
+.judul-form{
+    margin-top:0;
+    margin-bottom:25px;
+    color:#6f7fa7;
+    font-size:20px;
+    font-weight:normal;
+}
+
+.form-group{
+    margin-bottom:18px;
+}
+
+label{
+    font-size:13px;
+    font-weight:bold;
+    color:#333;
+}
+
+input[type="text"],
+select,
+textarea{
+    width:100%;
+    margin-top:7px;
+    padding:9px;
+    border:1px solid #d4d4d4;
+    border-radius:3px;
+    box-sizing:border-box;
+    font-size:12px;
+}
+
+textarea{
+    resize:none;
+}
+
+button{
+    width:100%;
+    padding:11px;
+    background:#4f73b7;
+    color:white;
+    border:none;
+    border-radius:3px;
+    font-size:12px;
+    cursor:pointer;
+}

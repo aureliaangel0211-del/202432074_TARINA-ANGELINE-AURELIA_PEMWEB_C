@@ -1,0 +1,79 @@
+/* Tarina Angeline Aurelia_202432074 */
+
+body{
+    margin:0;
+    background:#efefef;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width:72%;
+    margin:25px auto;
+}
+
+header{
+    background:#6da8bd;
+    text-align:center;
+    padding:30px 20px;
+}
+
+header h1{
+    margin:0;
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:12px;
+    margin:0 3px;
+    padding:5px 8px;
+    border:1px solid rgba(255,255,255,0.5);
+    border-radius:3px;
+}
+
+nav a.active{
+    background:white;
+    color:#6da8bd;
+}
+
+main{
+    padding:40px 20px;
+}
+
+main h2{
+    font-size:20px;
+    margin-bottom:25px;
+    color:#111;
+}
+
+.styled-table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border:2px solid #8bb9c9;
+}
+
+.styled-table th{
+    background:#6da8bd;
+    color:white;
+    padding:14px;
+    font-size:13px;
+    border:1px solid #8bb9c9;
+}
+
+.styled-table td{
+    padding:12px 14px;
+    font-size:13px;
+    border:1px solid #d7d7d7;
+}
+
+tbody tr{
+    background:white;
+}
